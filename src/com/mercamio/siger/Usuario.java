@@ -1,96 +1,71 @@
- 
 package com.mercamio.siger;
 
 public class Usuario {
 
-    // Atributos de la clase
     private int idUsuario;
-    private String nombreCompleto;
+    private String nombre;
+    private String apellido;
+    private String documento;
     private String correo;
     private String contrasenaHash;
-    private String rol;
-    private Boolean estado;
+    private String telefono;
+    private String estado;
+    private int idRol;
+    private int idSede;
 
-    // Método para iniciar sesión
-    public Boolean iniciarSesion() {
-        return false;
-    }
-
-    // Método para cerrar sesión
-    public void cerrarSesion() {
-        System.out.println("Sesión cerrada.");
-    }
-
-    // Método para cambiar contraseña
-    public void cambiarContrasena() {
-        System.out.println("Proceso de cambio de contraseña.");
-    }
-
-    // Método para registrar un incidente
-    public void registrarIncidente() {
-        System.out.println("Registro de incidente solicitado.");
-    }
-
-
-    // Constructor de la clase
-    public Usuario(int idUsuario, String nombreCompleto,
-                   String correo, String contrasenaHash,
-                   String rol, Boolean estado) {
+    public Usuario(int idUsuario, String nombre, String apellido,
+                  String documento, String correo, String contrasenaHash,
+                  String telefono, String estado, int idRol, int idSede) {
 
         this.idUsuario = idUsuario;
-        this.nombreCompleto = nombreCompleto;
+        this.nombre = nombre;
+        this.apellido = apellido;
+        this.documento = documento;
         this.correo = correo;
         this.contrasenaHash = contrasenaHash;
-        this.rol = rol;
+        this.telefono = telefono;
         this.estado = estado;
+        this.idRol = idRol;
+        this.idSede = idSede;
     }
 
-    // Métodos get y set
     public int getIdUsuario() {
         return idUsuario;
     }
 
-    public void setIdUsuario(int idUsuario) {
-        this.idUsuario = idUsuario;
+    public String getNombre() {
+        return nombre;
     }
 
-    public String getNombreCompleto() {
-        return nombreCompleto;
+    public String getApellido() {
+        return apellido;
     }
 
-    public void setNombreCompleto(String nombreCompleto) {
-        this.nombreCompleto = nombreCompleto;
+    public String getDocumento() {
+        return documento;
     }
 
     public String getCorreo() {
         return correo;
     }
 
-    public void setCorreo(String correo) {
-        this.correo = correo;
-    }
-
     public String getContrasenaHash() {
         return contrasenaHash;
     }
 
-    public void setContrasenaHash(String contrasenaHash) {
-        this.contrasenaHash = contrasenaHash;
+    public String getTelefono() {
+        return telefono;
     }
 
-    public String getRol() {
-        return rol;
-    }
-
-    public void setRol(String rol) {
-        this.rol = rol;
-    }
-
-    public Boolean getEstado() {
+    public String getEstado() {
         return estado;
     }
 
-    public void setEstado(Boolean estado) {
-        this.estado = estado;
+    public int getIdRol() {
+        return idRol;
+    }
+
+    public int getIdSede() {
+        return idSede;
     }
 }
